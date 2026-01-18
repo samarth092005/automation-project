@@ -1,0 +1,9 @@
+source:
+  type : csv
+  path: data/raw/sales_data.csv
+
+
+database:
+  name: automation_db
+  table: raw_data
+
